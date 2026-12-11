@@ -9,26 +9,26 @@ export default function ConsultingPage() {
     <>
       <Seo
         title="보안 컨설팅"
-        description="진단 보고서에 머물지 않고 조직이 지속 운영할 수 있는 보안 위험관리 체계를 설계합니다."
+        description="취약점 분석·평가를 중심으로, 진단 보고서에 머물지 않고 조직이 지속 운영할 수 있는 보안 위험관리 체계를 설계합니다."
       />
       <section className="page-hero page-hero--consulting">
         <div className="container">
-          <span className="eyebrow eyebrow--light">SECURITY CONSULTING</span>
+          <span className="eyebrow eyebrow--light">보안 컨설팅</span>
           <h1>
-            보고서가 아니라,
+            취약점을 정확히 진단하고,
             <br />
-            움직이는 보안체계를 만듭니다.
+            조치까지 이어지게 합니다.
           </h1>
           <p>
-            현황을 정확히 진단하고 현실적인 개선 우선순위를 정한 뒤, 조직이
-            스스로 운영할 수 있도록 도구와 프로세스를 함께 설계합니다.
+            취약점 분석·평가를 중심으로 현황을 진단하고 개선 우선순위를 정한 뒤,
+            조직이 스스로 운영할 수 있도록 점검 절차와 도구를 함께 설계합니다.
           </p>
         </div>
       </section>
       <section className="section">
         <div className="container">
           <SectionHeading
-            eyebrow="CONSULTING AREAS"
+            eyebrow="컨설팅 분야"
             title="조직의 환경과 문화를 고려한 맞춤 컨설팅 제공"
             description="규제 요구사항과 기술 환경, 실제 운영 여력을 함께 고려합니다."
           />

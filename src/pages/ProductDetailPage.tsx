@@ -40,7 +40,7 @@ export default function ProductDetailPage() {
             <p>{product.description}</p>
             <div className="hero-actions">
               <Link className="button button--white" to="/support#inquiry">
-                데모·상담 요청 <ArrowRight />
+                상담 요청 <ArrowRight />
               </Link>
               <Link className="button button--dark-ghost" to="/products">
                 전체 제품
@@ -52,11 +52,20 @@ export default function ProductDetailPage() {
           </div>
         </div>
       </section>
+      <section className="section section--tint">
+        <div className="container">
+          <SectionHeading
+            eyebrow="이런 어려움이 있다면"
+            title={product.problem}
+            centered
+          />
+        </div>
+      </section>
       <section className="section">
         <div className="container">
           <SectionHeading
-            eyebrow="WHAT IT DELIVERS"
-            title="보안 업무를 더 빠르고, 명확하게"
+            eyebrow="도입 후 달라지는 점"
+            title="보안 업무가 더 빠르고, 명확해집니다"
             centered
           />
           <div className="benefit-grid">
@@ -74,8 +83,8 @@ export default function ProductDetailPage() {
         <div className="container split-layout">
           <div>
             <SectionHeading
-              eyebrow="CORE CAPABILITIES"
-              title="현업 중심의 핵심 기능"
+              eyebrow="주요 기능"
+              title="이렇게 해결합니다"
               description={product.summary}
             />
             <ul className="feature-list">
@@ -100,15 +109,15 @@ export default function ProductDetailPage() {
             </div>
             <div className="detail-steps">
               <span>
-                Collect<small>데이터 수집</small>
+                수집<small>데이터 수집</small>
               </span>
               <i />
               <span>
-                Analyze<small>기준 기반 분석</small>
+                분석<small>기준 기반 분석</small>
               </span>
               <i />
               <span>
-                Act<small>조치와 추적</small>
+                조치<small>조치와 추적</small>
               </span>
             </div>
             <div className="detail-log">
@@ -191,11 +200,11 @@ export default function ProductDetailPage() {
         <div className="container">
           <div>
             <span>{product.name.toUpperCase()}</span>
-            <h2>우리 환경에 적용되는 모습을 직접 확인하세요.</h2>
-            <p>업무 시나리오에 맞춘 데모와 도입 범위를 안내합니다.</p>
+            <h2>우리 환경에 맞는 도입 방법을 상담해 보세요.</h2>
+            <p>점검 대상과 업무에 맞춰 도입 범위와 진행 방식을 안내합니다.</p>
           </div>
           <Link className="button button--white" to="/support#inquiry">
-            데모 요청 <ArrowRight />
+            상담 요청 <ArrowRight />
           </Link>
         </div>
       </section>

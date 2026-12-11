@@ -9,19 +9,19 @@ export default function ProductsPage() {
     <>
       <Seo
         title="보안 제품"
-        description="ASPM, 인프라 취약점 점검, 수탁사 점검, Security ITSM, 개인정보 접속기록 관리 제품을 확인하세요."
+        description="상시 취약점 점검을 중심으로 ASPM 위험관리, 수탁사 점검, 개인정보 접속기록 관리 제품을 확인하세요."
       />
       <section className="page-hero">
         <div className="container">
-          <span className="eyebrow eyebrow--light">PRODUCTS</span>
+          <span className="eyebrow eyebrow--light">제품</span>
           <h1>
-            현장에서 쓰이는 기능부터,
+            상시 취약점 점검을 중심으로,
             <br />
-            전사 위험관리까지
+            필요한 제품을 쉽게 골라 보세요.
           </h1>
           <p>
-            독립적인 보안 업무를 빠르게 개선하고, 필요할 때 하나의 통합
-            플랫폼으로 연결할 수 있습니다.
+            각 제품이 어떤 어려움을 해결하는지부터 설명합니다. 필요한 것부터
+            시작하고, 이후 서로 연결해 사용할 수 있습니다.
           </p>
         </div>
       </section>
@@ -30,7 +30,7 @@ export default function ProductsPage() {
           <div className="product-list">
             {products.map(
               (
-                { slug, name, eyebrow, description, highlights, icon: Icon },
+                { slug, name, eyebrow, summary, problem, highlights, icon: Icon },
                 index,
               ) => (
                 <article key={slug} className="product-row">
@@ -41,7 +41,10 @@ export default function ProductsPage() {
                   <div>
                     <small>{eyebrow}</small>
                     <h2>{name}</h2>
-                    <p>{description}</p>
+                    <p>{summary}</p>
+                    <p className="product-row__problem">
+                      <b>이런 어려움이 있다면</b> {problem}
+                    </p>
                     <ul>
                       {highlights.slice(0, 3).map((item) => (
                         <li key={item}>
@@ -66,8 +69,8 @@ export default function ProductsPage() {
       <section className="cta-strip">
         <div className="container">
           <SectionHeading
-            title="어떤 제품부터 시작해야 할지 고민되시나요?"
-            description="현재 업무와 연동 환경을 확인해 가장 효과가 빠른 도입 순서를 제안합니다."
+            title="어떤 제품이 맞는지 고민되시나요?"
+            description="현재 업무와 점검 대상을 알려주시면 가장 효과가 빠른 시작점을 제안합니다."
           />
           <Link className="button button--primary" to="/support#inquiry">
             제품 구성 상담 <ArrowRight />

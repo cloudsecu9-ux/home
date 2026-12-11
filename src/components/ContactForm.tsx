@@ -9,7 +9,7 @@ type Status = {
 };
 const initial = {
   inquiryType: "PRODUCT",
-  product: "ASPM",
+  product: products[0].name,
   name: "",
   company: "",
   title: "",

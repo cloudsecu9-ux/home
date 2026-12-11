@@ -4434,3 +4434,32 @@ main > .section .section-heading p {
     padding: 24px;
   }
 }
+
+/* 홈: 진행 방식 4단계 */
+.how-grid--four {
+  grid-template-columns: repeat(4, 1fr);
+}
+.how-grid--four article {
+  min-height: 230px;
+  padding: 34px 28px;
+}
+@media (max-width: 900px) {
+  .how-grid--four {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 560px) {
+  .how-grid--four {
+    grid-template-columns: 1fr;
+  }
+}
+
+.product-row__problem {
+  margin-top: 10px;
+  color: var(--muted, #5b6b7a);
+  font-size: 0.92rem;
+}
+.product-row__problem b {
+  margin-right: 6px;
+  color: var(--ink, #0b2233);
+}

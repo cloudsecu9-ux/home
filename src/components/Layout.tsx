@@ -5,6 +5,7 @@ import { products } from "../data";
 import Logo from "./Logo";
 
 const nav = [
+  ["상시 취약점 점검", "/products/infra-scan"],
   ["컨설팅", "/consulting"],
   ["침투테스트", "/penetration-testing"],
   ["회사소개", "/company"],
@@ -107,14 +108,14 @@ export default function Layout() {
           <div>
             <Logo inverse />
             <p>
-              국내 업무환경에 맞는 가장 효율적이고
+              서버·DB 취약점을 상시 점검하고
               <br />
-              합리적인 상시 보안 위험관리
+              조치까지 관리하는 보안 전문 기업
             </p>
           </div>
           <div>
             <h2>바로가기</h2>
-            <Link to="/products/aspm">ASPM</Link>
+            <Link to="/products/infra-scan">상시 취약점 점검</Link>
             <Link to="/consulting">보안 컨설팅</Link>
             <Link to="/penetration-testing">침투테스트</Link>
             <Link to="/support#faq">자주 묻는 질문</Link>
