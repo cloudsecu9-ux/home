@@ -330,6 +330,8 @@ app.use((error, _request, response, _next) => {
     .status(400)
     .json({ success: false, message: "요청을 처리할 수 없습니다." });
 });
-app.listen(port, () =>
+// HOST 가 지정되면 해당 주소로만 연다(운영 서버는 127.0.0.1 로 두고 웹 서버가 /api 를 전달한다).
+const host = process.env.HOST || undefined;
+app.listen(port, host, () =>
   console.info(`Securengine server listening on http://localhost:${port}`),
 );
